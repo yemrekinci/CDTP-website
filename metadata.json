@@ -1,0 +1,7 @@
+{
+  "name": "Akıllı Saat Takip Sistemi",
+  "description": "ESP32-C3 tabanlı akıllı saat için nabız, düşme tespiti ve acil durum takip uygulaması.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
